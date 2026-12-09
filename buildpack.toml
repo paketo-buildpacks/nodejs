@@ -20,44 +20,44 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '8.13.0'
+version = '8.14.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.1'
+version = '2.6.2'
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.7.33'
+version = '2.7.34'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-run-script'
-version = '2.3.64'
+version = '2.3.65'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-start'
-version = '2.7.17'
+version = '2.7.18'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-start'
-version = '2.5.47'
+version = '2.5.48'
 optional = true
 
 [[order.group]]
@@ -83,40 +83,40 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/cpython'
-version = '1.19.2'
+version = '1.20.0'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '8.13.0'
+version = '8.14.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/npm-install'
-version = '2.3.40'
+version = '2.3.41'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-run-script'
-version = '2.3.64'
+version = '2.3.65'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-start'
-version = '2.7.17'
+version = '2.7.18'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/npm-start'
-version = '2.5.17'
+version = '2.5.18'
 optional = true
 
 [[order.group]]
@@ -142,21 +142,21 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/tini'
-version = '0.5.2'
+version = '0.5.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '8.13.0'
+version = '8.14.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-start'
-version = '2.7.17'
+version = '2.7.18'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
