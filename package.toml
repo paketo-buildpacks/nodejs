@@ -5,25 +5,25 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/cpython:1.20.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.0.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-start:2.7.18'
+uri = 'docker://docker.io/paketobuildpacks/node-start:2.8.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/npm-install:2.3.41'
+uri = 'docker://docker.io/paketobuildpacks/npm-install:2.4.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/npm-start:2.5.18'
+uri = 'docker://docker.io/paketobuildpacks/npm-start:2.6.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.34'
+uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.35'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-start:2.5.48'
+uri = 'docker://docker.io/paketobuildpacks/yarn-start:2.6.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
