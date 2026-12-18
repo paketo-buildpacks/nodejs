@@ -35,7 +35,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.0.0'
+version = '9.1.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
@@ -98,7 +98,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.0.0'
+version = '9.1.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/npm-install'
@@ -152,7 +152,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.0.0'
+version = '9.1.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-start'
