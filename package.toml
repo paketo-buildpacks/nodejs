@@ -5,7 +5,7 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/cpython:1.20.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:9.0.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/node-start:2.8.1'
